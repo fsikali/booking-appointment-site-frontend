@@ -1,9 +1,9 @@
 export interface HeroContent {
-	eyebrow?: string;
+	eyebrow: string;
 	title: string;
 	description: string;
-	buttonText?: string;
-	buttonHref?: string;
+	buttonText: string;
+	buttonHref: string;
 	image: string;
 	imageAlt: string;
 }
